@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block titulo %}Hotel Pet - Acesso inválido{% endblock %}
+
+{% block conteudo %}
+    <div class="erros">
+        <h2>Acesso não permitido</h2>
+        <p>A página de contato recebe apenas envios do formulário (método POST).
+           Sua requisição usou o método <strong>{{ metodo }}</strong>.</p>
+    </div>
+    <p><a href="/">Ir para o formulário de contato</a></p>
+{% endblock %}

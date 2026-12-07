@@ -1,0 +1,15 @@
+# Ambientes virtuais (cada um recria com o README)
+.venv/
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Senhas e configurações locais (vai ser importante na atividade do PostgreSQL)
+.env
+
+# Materiais do professor (slides, PDFs) - não publicar
+materiais/
+
+# Arquivos .zip de entrega
+*.zip

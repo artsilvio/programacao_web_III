@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block titulo %}Hotel Pet - Início{% endblock %}
+
+{% block conteudo %}
+    {# {{ nome }} é escapado automaticamente pelo Jinja2 (autoescape). Não usar |safe. #}
+    <h2>Olá, {{ nome }}!</h2>
+    <p class="info">Data e hora do servidor: <strong>{{ data_hora }}</strong></p>
+
+    <h3>Nossos serviços</h3>
+    <ul>
+        {% for servico in servicos %}
+            <li>{{ servico }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Fale conosco</h3>
+
+    {% if erros %}
+        <div class="erros">
+            <strong>Não foi possível enviar:</strong>
+            <ul>
+                {% for erro in erros %}
+                    <li>{{ erro }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+
+    <form action="/contato" method="post">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" value="{{ form.nome }}">
+
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email" value="{{ form.email }}">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4">{{ form.mensagem }}</textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+{% endblock %}

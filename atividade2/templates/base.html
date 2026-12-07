@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Hotel Pet{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+        header { border-bottom: 3px solid #2a7a5f; margin-bottom: 1.5rem; }
+        h1 { color: #2a7a5f; }
+        .info { color: #555; }
+        .erros { background: #fde8e8; border: 1px solid #e0a0a0; padding: .75rem 1rem; border-radius: 6px; }
+        .sucesso { background: #e6f4ea; border: 1px solid #9fd0ae; padding: .75rem 1rem; border-radius: 6px; }
+        form label { display: block; margin-top: .75rem; font-weight: bold; }
+        form input, form textarea { width: 100%; padding: .5rem; box-sizing: border-box; }
+        button { margin-top: 1rem; padding: .6rem 1.2rem; background: #2a7a5f; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐾 Hotel Pet</h1>
+    </header>
+    {% block conteudo %}{% endblock %}
+</body>
+</html>
